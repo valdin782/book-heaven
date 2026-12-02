@@ -47,6 +47,7 @@ body {
     align-items: center;
     padding-top: 100px;
     padding-bottom: 100px;
+    background-color: #232627;
 }
 .second-section-img {
     width: 500px;
@@ -90,7 +91,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: #232627;
+    background-color: #1e1f22;
     padding-top: 100px;
     padding-bottom: 100px;
 }
@@ -131,7 +132,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: #1e1f22;
+    background-color: #2f4f4f;
     padding-top: 100px;
     padding-bottom: 100px;
 }
