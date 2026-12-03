@@ -6,7 +6,7 @@ body {
     font-size: 22px;
 }
 .section-main {
-    background-color: #556b2f;
+    background-color: #3d4d22;
     padding-top: 40px;
     padding-bottom: 20px;
     display: flex;
@@ -47,7 +47,7 @@ body {
     align-items: center;
     padding-top: 100px;
     padding-bottom: 100px;
-    background-color: #232627;
+    background-color: #747373;
 }
 .second-section-img {
     width: 500px;
@@ -68,18 +68,19 @@ body {
 .section-title {
     margin-top: 0;
     margin-bottom: 40px;
-    color: #556b2f;
+    color: #7a9944;
     font-size: 32px;
     font-weight: bold;
     text-transform: capitalize;
 }
 .second-section-text {
     margin: 30px;
-    color: #666;
+    color: #c8c8c8;
     font-size: 18px;
+    font-size: 20px;
 }
 .second-section-name {
-    color: #556b2f;
+    color: #7a9944;
     text-transform: capitalize;
 }
 .second-section-name2 {
@@ -91,9 +92,10 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: #1e1f22;
+    background-color: #575757;
     padding-top: 100px;
     padding-bottom: 100px;
+    color: #8fbc8f;
 }
 .third-section-books {
     display: flex;
@@ -114,13 +116,13 @@ body {
 .book-title {
     margin-top: 10px;
     margin-bottom: 5px;
-    color: #556b2f;
+    color: #51bc51;
     font-size: 22px;
     font-weight: bold;
 }
 .book-author {
     margin: 2px 0;
-    color: #666;
+    color: #9f9f9f;
 }
 .book-price {
     margin: 0;
@@ -132,7 +134,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    background-color: #2f4f4f;
+    background-color: #1f3434;
     padding-top: 100px;
     padding-bottom: 100px;
 }
@@ -173,10 +175,11 @@ body {
 .footer-button {
     margin-top: 30px;
     padding: 10px 20px;
-    background-color: #8fbc8f;
+    background-color: #509750;
     color: #ffffff;
     font-weight: bold;
     border: none;
     border-radius: 25px;
     cursor: pointer;
+    font-size: 23px;
 }
